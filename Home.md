@@ -1,3 +1,4 @@
 # Welcome to the Orange OS LE CLI Installer wiki!
 
-If you have found a bug or security vulnerability, look at <page to be made soon>.
+## Orange OS LE is a project to make a versatile, **easily** customizable and beautiful OS based on arch linux. The OS is still very much in development, so it is recommended to be used in a VM.
+
